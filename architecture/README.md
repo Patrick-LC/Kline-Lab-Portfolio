@@ -1,7 +1,7 @@
 # 系統架構
 
 ```mermaid
-flowchart LR
+flowchart TD
   A[已收盤 BTC 與 ETH 行情] --> B[依決策時點產生特徵]
   B --> C[多時距預測]
   C --> D[保存預測快照]

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="278" viewBox="0 0 920 278" role="img" aria-labelledby="title desc">
+<title id="title">Historical variance loss by forecast horizon</title>
+<desc id="desc">Lower is better. Relative to HAR, Ridge reduced pooled loss by 12.88% at H1 and 5.93% at H4.</desc>
+<rect width="920" height="278" rx="12" fill="#f6f8fb"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#12263b">
+<text x="25" y="31" text-anchor="start" font-weight="700" fill="#142d43" font-size="19">Historical volatility forecast loss</text>
+<text x="894" y="30" text-anchor="end" font-weight="400" fill="#475c70" font-size="14">QLIKE   /   lower is better</text>
+<path d="M25 48 H895 M460 65 V250" stroke="#cfdae4"/>
+<text x="25" y="79" text-anchor="start" font-weight="700" fill="#142d43" font-size="18">1 hour</text>
+<text x="439" y="79" text-anchor="end" font-weight="700" fill="#116658" font-size="14">Ridge vs HAR   −12.88%</text>
+<line x1="93" x2="93" y1="95" y2="229" stroke="#cbd7df"/>
+<text x="93" y="251" text-anchor="middle" font-weight="400" fill="#51647b" font-size="13">0</text>
+<line x1="223" x2="223" y1="95" y2="229" stroke="#cbd7df"/>
+<text x="223" y="251" text-anchor="middle" font-weight="400" fill="#51647b" font-size="13">0.25</text>
+<line x1="353" x2="353" y1="95" y2="229" stroke="#cbd7df"/>
+<text x="353" y="251" text-anchor="middle" font-weight="400" fill="#51647b" font-size="13">0.50</text>
+<text x="25" y="121" text-anchor="start" font-weight="400" fill="#142d43" font-size="15">HAR</text>
+<rect x="93" y="104" width="238.232" height="22" rx="2" fill="#677990"/>
+<text x="439" y="121" text-anchor="end" font-weight="400" fill="#142d43" font-size="15">0.4581</text>
+<text x="25" y="167" text-anchor="start" font-weight="400" fill="#142d43" font-size="15">HGB</text>
+<rect x="93" y="150" width="213.871" height="22" rx="2" fill="#4776a2"/>
+<text x="439" y="167" text-anchor="end" font-weight="400" fill="#142d43" font-size="15">0.4113</text>
+<text x="25" y="213" text-anchor="start" font-weight="700" fill="#142d43" font-size="15">Ridge</text>
+<rect x="93" y="196" width="207.558" height="22" rx="2" fill="#127465"/>
+<text x="439" y="213" text-anchor="end" font-weight="700" fill="#142d43" font-size="15">0.3991</text>
+<text x="480" y="79" text-anchor="start" font-weight="700" fill="#142d43" font-size="18">4 hours</text>
+<text x="894" y="79" text-anchor="end" font-weight="700" fill="#116658" font-size="14">Ridge vs HAR   −5.93%</text>
+<line x1="548" x2="548" y1="95" y2="229" stroke="#cbd7df"/>
+<text x="548" y="251" text-anchor="middle" font-weight="400" fill="#51647b" font-size="13">0</text>
+<line x1="678" x2="678" y1="95" y2="229" stroke="#cbd7df"/>
+<text x="678" y="251" text-anchor="middle" font-weight="400" fill="#51647b" font-size="13">0.25</text>
+<line x1="808" x2="808" y1="95" y2="229" stroke="#cbd7df"/>
+<text x="808" y="251" text-anchor="middle" font-weight="400" fill="#51647b" font-size="13">0.50</text>
+<text x="480" y="121" text-anchor="start" font-weight="400" fill="#142d43" font-size="15">HAR</text>
+<rect x="548" y="104" width="213.402" height="22" rx="2" fill="#677990"/>
+<text x="894" y="121" text-anchor="end" font-weight="400" fill="#142d43" font-size="15">0.4104</text>
+<text x="480" y="167" text-anchor="start" font-weight="400" fill="#142d43" font-size="15">HGB</text>
+<rect x="548" y="150" width="204.677" height="22" rx="2" fill="#4776a2"/>
+<text x="894" y="167" text-anchor="end" font-weight="400" fill="#142d43" font-size="15">0.3936</text>
+<text x="480" y="213" text-anchor="start" font-weight="700" fill="#142d43" font-size="15">Ridge</text>
+<rect x="548" y="196" width="200.750" height="22" rx="2" fill="#127465"/>
+<text x="894" y="213" text-anchor="end" font-weight="700" fill="#142d43" font-size="15">0.3861</text>
+</g>
+</svg>

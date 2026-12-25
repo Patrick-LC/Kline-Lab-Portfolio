@@ -1,4 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 666 224" role="img" aria-label="Kline Lab synthetic presentation">
-<rect width="666" height="224" rx="16" fill="#0b1b2a"/>
-<g font-family="system-ui,sans-serif"><text x="26" y="43" font-size="26" font-weight="700" fill="#fff">Kline Lab</text>
-<text x="26" y="70" font-size="13" letter-spacing="2" fill="#a1bfd6">ILLUSTRATIVE MOCKUP · NOT A SCREENSHOT</text><g transform="translate(26,98)"><rect width="190" height="92" rx="13" fill="#143044"/><text x="14" y="31" font-size="13" fill="#9bc8ef">CLOSED BAR</text><text x="14" y="62" font-size="22" fill="#fff">H1</text></g><g transform="translate(236,98)"><rect width="190" height="92" rx="13" fill="#143044"/><text x="14" y="31" font-size="13" fill="#9bc8ef">FORECAST</text><text x="14" y="62" font-size="22" fill="#fff">1–4 hours</text></g><g transform="translate(446,98)"><rect width="190" height="92" rx="13" fill="#143044"/><text x="14" y="31" font-size="13" fill="#9bc8ef">EVALUATION</text><text x="14" y="62" font-size="22" fill="#fff">Awaiting close</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="392" viewBox="0 0 920 392" role="img" aria-labelledby="title desc">
+  <title id="title">Kline Lab · Scoring a forecast after each close</title>
+  <desc id="desc">Synthetic data. The forecast and interval are fixed at noon. The four-hour return is forecast at 1 percent, observed at 2 percent, and the flat baseline is 0. The two-hour observation falls outside its interval.</desc>
+  <rect width="920" height="392" rx="14" fill="#f6f8fb"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#142d43">
+    <g font-size="19" font-weight="700">
+      <text x="25" y="34">One forecast, four closing times</text>
+      <text x="895" y="32" font-size="13" text-anchor="end" fill="#536b80">SYNTHETIC EXAMPLE  /  12:00 UTC</text>
+    </g>
+    <path d="M25 52 H895 M626 73 V364" fill="none" stroke="#cdd9e2"/>
+    <g font-size="14" fill="#334e64">
+      <rect x="27" y="72" width="19" height="12" rx="2" fill="#c7dbf7"/>
+      <text x="54" y="83">Interval</text>
+      <circle cx="160" cy="78" r="5" fill="#275fae"/>
+      <text x="172" y="83">Forecast</text>
+      <path d="M279 71 l7 7 -7 7 -7 -7 Z" fill="#b24d19"/>
+      <text x="293" y="83">Observed return</text>
+      <path d="M450 78 h25" stroke="#607489" stroke-dasharray="5 3" stroke-width="2"/>
+      <text x="483" y="83">Flat baseline</text>
+    </g>
+    <g stroke="#d4dfe9" fill="none">
+      <path d="M77 110H598 M77 164H598 M77 218H598 M77 326H598"/>
+      <path d="M77 272H598" stroke="#607489" stroke-dasharray="6 4" stroke-width="1.7"/>
+    </g>
+    <g font-size="14" text-anchor="end" fill="#51647b">
+      <text x="63" y="115">+3%</text><text x="63" y="169">+2%</text><text x="63" y="223">+1%</text>
+      <text x="63" y="277">0%</text><text x="63" y="331">−1%</text>
+    </g>
+    <g stroke="#b6d2f5" stroke-width="22" stroke-linecap="butt">
+      <path d="M142 258.5 V312.5 M272 218 V299 M402 191 V299 M532 150.5 V285.5"/>
+    </g>
+    <g fill="#275fae" stroke="#fff" stroke-width="1.5">
+      <circle cx="142" cy="285.5" r="6.5"/><circle cx="272" cy="258.5" r="6.5"/>
+      <circle cx="402" cy="245" r="6.5"/><circle cx="532" cy="218" r="6.5"/>
+    </g>
+    <g fill="#b24d19" stroke="#fff" stroke-width="1.5">
+      <path d="M142 291l8 8 -8 8 -8 -8Z M272 183l8 8 -8 8 -8 -8Z M402 250.5l8 8 -8 8 -8 -8Z M532 156l8 8 -8 8 -8 -8Z"/>
+    </g>
+    <g text-anchor="middle" fill="#334e64" font-size="15">
+      <text x="142" y="356">13:00</text><text x="272" y="356">14:00</text>
+      <text x="402" y="356">15:00</text><text x="532" y="356">16:00</text>
+    </g>
+    <text x="652" y="89" font-size="17" font-weight="700">At 16:00 UTC</text>
+    <g font-size="15">
+      <text x="652" y="131" fill="#b24d19">Observed</text>
+      <text x="652" y="163" fill="#275fae">Forecast</text>
+      <text x="652" y="195" fill="#51647b">Baseline</text>
+      <g text-anchor="end" font-weight="700">
+        <text x="892" y="131">+2.00%</text><text x="892" y="163">+1.00%</text><text x="892" y="195">0.00%</text>
+      </g>
+      <path d="M652 217H892" stroke="#cdd9e2"/>
+      <text x="652" y="249" font-weight="700">Absolute error</text>
+      <text x="652" y="285">Forecast</text><text x="652" y="316">Baseline</text>
+      <g text-anchor="end" font-weight="700">
+        <text x="892" y="285" fill="#275fae">1.00 pp</text><text x="892" y="316">2.00 pp</text>
+      </g>
+      <text x="652" y="356" font-size="13" fill="#51647b">pp = percentage points</text>
+    </g>
+  </g>
+</svg>
